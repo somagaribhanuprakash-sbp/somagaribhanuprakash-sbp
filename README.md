@@ -39,7 +39,7 @@
 
 <h3 align="left">📊 GitHub Stats:</h3>
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=somagaribhanuprakash-sbp&show_icons=true&theme=dark" alt="stats" />
+  <img src="[https://github-readme-stats.vercel.app/api?username=somagaribhanuprakash-sbp&show_icons=true](https://github-readme-stats.vercel.app/api?username=somagaribhanuprakash-sbp&show_icons=true)&theme=dark" alt="stats" />
 </p>
 
 <p align="center"><i>📌 Feel free to explore my <a href="https://github.com/somagaribhanuprakash-sbp/CyberSecurity">Cybersecurity Lab Portfolio</a> — always open to feedback and internship opportunities!</i></p>
